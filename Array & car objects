@@ -1,0 +1,111 @@
+class Student with attributes 
+
+
+package array;
+
+ class stud{    //attributes
+	 String name;
+	 int roll;
+	 int age;
+ }
+
+public class Student {//behaviors
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		stud student=new stud();
+		    
+		student.name=" Roshan";
+		student.roll= 22293154;
+		student.age=21;
+	
+			System.out.println("student name:"+student.name);
+			
+			System.out.println("student roll:"+student.roll);
+			System.out.println("Student age:"+student.age);
+		}
+		
+	}
+---------------- X --------------
+                  
+
+Bank statement
+
+   constructor to initialize class objects
+
+package array;
+
+ class Stude {
+	int sub(int a,int b) {
+		int c=a-b;
+		return c;
+	  }
+}
+
+public class Constructor {
+	public static void main(String[] args) {
+		Stude sentence=new Stude();
+		int sub=sentence.sub(1,4);
+		System.out.println(sub);
+}
+}
+----------------- X -----------------
+ 
+multiply 3 values 
+    
+     package array;
+
+ class Stude {
+	int mul(int a,int b,int c) {
+		int d=a*b*c;
+		return d;
+	  }
+}
+
+public class Constructor {
+	public static void main(String[] args) {
+		Stude sentence=new Stude();
+		int mul=sentence.mul(1,4,7);
+		System.out.println(mul);
+}
+}
+------------------- X -----------------
+
+       
+Bank azccounts ;
+
+
+package printing;
+import java.util.Scanner;
+class Bankaccount{
+	   String name;
+	   double balance;
+	   Bankaccount(String name,double balance)
+	   {
+		   this.name=name;
+		   this.balance=balance;
+	   }
+	   void deposit(double amount) {
+		   if(amount>0)
+		   {
+			   balance += amount;
+			   System.out.println("Successfully deposited:"+amount);
+		   }
+		   else {
+			   System.out.println("Deposit amount must be positive.");
+		   }
+	   }
+	   void withdraw(double amount) {
+		   if(amount>0 && amount<=balance)
+		   {
+			   balance-=amount;
+			   System.out.println("Withdrawn"+amount);
+		   }
+		   else {
+			   System.out.println("Invalid or insufficient balance");
+		   }
+	   }
+	   void showbalance()
+	   {
+		   System.out.println("Shoe balance:"+balance);
+	   }
